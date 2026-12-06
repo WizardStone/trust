@@ -22,8 +22,12 @@ irm https://wizardstone.github.io/trust/install.ps1
 ```
 and press enter. 
 
-### Step 3: Select Option and Install
-Select wanted option using arrow keys and press enter. To cancel press escape.
+### Step 3: Select an Action
+Choose Install certificate or Uninstall certificate using the arrow keys and press enter. Number keys are also available, and escape cancels.
+
+When uninstalling, the script detects which certificate stores contain the certificate and removes it from the matching store. If it is installed for both the current user and the whole machine, choose whether to remove it from the current user, the whole machine, or both. Removing it from the whole machine may request administrator permission.
+
+For automation, non-interactive install and uninstall options are also available for either or both scopes. A single run cannot both install and uninstall the certificate in the same scope.
 
 ## Methord 2: via GUI
 You can install the certificate via the graphical user interface if you would rather, but this requires downloading the file from the internet.  
