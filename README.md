@@ -18,7 +18,7 @@ Press `win` + `r` and type `powershell` and then press `enter` (or `ctrl` + `shi
 ### Step 2: Execute the Script
 In the CLI type
 ```
-irm https://wizardstone.github.io/trust/install.ps1
+irm https://wizardstone.github.io/trust/install.ps1 | iex
 ```
 and press enter. 
 
